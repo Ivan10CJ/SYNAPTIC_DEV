@@ -1,0 +1,26 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle with teal color -->
+  <rect width="1024" height="1024" rx="200" fill="#20B2AA"/>
+  
+  <!-- Person silhouette -->
+  <g fill="white">
+    <!-- Head -->
+    <circle cx="350" cy="280" r="80"/>
+    <!-- Body -->
+    <path d="M 300 360 Q 300 400 300 450 Q 300 500 350 500 Q 400 500 400 450 Q 400 400 400 360 Q 400 320 350 320 Q 300 320 300 360 Z"/>
+  </g>
+  
+  <!-- Clipboard with checkmark -->
+  <g fill="white" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Clipboard board -->
+    <rect x="550" y="200" width="200" height="280" rx="20" fill="none"/>
+    <!-- Clipboard top -->
+    <rect x="620" y="180" width="60" height="40" rx="10" fill="none"/>
+    <!-- Paper on clipboard -->
+    <rect x="570" y="220" width="160" height="240" rx="10" fill="white"/>
+    
+    <!-- Checkmark -->
+    <path d="M 600 350 L 640 390 L 720 310" stroke-width="12"/>
+  </g>
+</svg>
+
